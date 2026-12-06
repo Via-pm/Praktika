@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для подрядчиков — АльфаТех</title>
+    <link rel="icon" href="image/logo/logo_head.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body id="top">
+    <header class="header">
+        <div class="header__block">
+            <img class="header__nav_img" src="image/icon/menu.svg" alt="меню">
+            <img class="header__logo" src="image/logo/logo.svg" alt="АльфаТех">
+<div class="header__city">
+    <img class="header__city_content_img" src="image/icon/marker.svg" alt="Город">
+    <div class="header__city_content">
+        <p class="header__city_content_text text">Ваш город</p>
+        <select name="city" class="header__city_select">
+            <option class="header__city_select_option" value="ekb">Екатеринбург</option>
+            <option class="header__city_select_option" value="tyumen">Тюмень</option>
+        </select>
+    </div>
+</div>
+
+<div class="header__search">
+    <input type="search" placeholder="Поиск" class="header__search_input">
+    <img class="header__search_icon" src="image/icon/search.svg" alt="Поиск">
+</div>
+
+<div class="header__phone">
+    <img class="header__phone_img" src="/image/icon/phone_nomb.svg" alt="Телефон">
+    <img class="header__phone_number_img" src="image/icon/phone.svg" alt="Телефон">
+    <div class="header__phone_number">
+        <p class="header__phone_number_text text">+7 (343) 243-59-49</p>
+        <a href="#" class="header__phone_call">Заказать звонок</a>
+    </div>
+</div>
+
+<div class="header__action">
+    <div class="header__action_block">
+        <img class="header__action_block_icon" src="image/icon/zamok.svg" alt="Личный кабинет">
+    </div>
+    <div class="header__action_block">
+        <img class="header__action_block_icon" src="image/icon/traid.svg" alt="Сравнение">
+        <div class="header__action_block_icon-count">0</div>
+    </div>
+    <div class="header__action_block">
+        <img class="header__action_block_icon" src="image/icon/favorit.svg" alt="Избранное">
+        <div class="header__action_block_icon-count">0</div>
+    </div>
+    <div class="header__action_block">
+        <img class="header__action_block_icon" src="image/icon/karzina.svg" alt="Корзина">
+        <div class="header__action_block_icon-count">0</div>
+    </div>
+</div>
+</div>
+
+<nav class="header__nav">
+    <ul class="header__nav_blok">
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">О компании</a>
+            <ul class="header__nav_item_dropdown">
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">ГосОборонЗаказ</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Партнеры</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Реквизиты</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Сертификаты</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Отзывы</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Новости</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Оферта</a>
+                </li>
+            </ul>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Каталог</a>
+            <ul class="header__nav_item_dropdown">
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Кровельные
+                        материалы</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Внутренняя
+                        отделка</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Теплоизоляция</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Инструмент
+                        и хоз товары</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Краска,
+                        грунтовка, герметик, пена, клей</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Гипсокартон, профиля, комплектующие</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Крепеж,
+                        метизы</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Общестроительные материалы</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Сухие
+                        смеси</a></li>
+            </ul>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Услуги</a>
+            <ul class="header__nav_item_dropdown">
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Расчёт
+                        сэндвич-панелей</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Разработка
+                        ассортимента магазина</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Расчёт
+                        звукоизоляции</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Оптимизация сметы</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Транспортные услуги</a>
+                </li>
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Калькулятор СФТК</a></li>
+            </ul>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Как купить</a>
+            <ul class="header__nav_item_dropdown">
+                <li class="header__nav_item_dropdown_item"><a href="#"
+                        class="header__nav_item_dropdown_link">Вопрос-ответ</a></li>
+            </ul>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Проекты</a>
+            <ul class="header__nav_item_dropdown">
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Жилые
+                        дома</a></li>
+                <li class="header__nav_item_dropdown_item"><a href="#" class="header__nav_item_dropdown_link">Объекты
+                        общего назначения</a>
+                </li>
+            </ul>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Новости</a>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Блог</a>
+        </li>
+
+        <li class="header__nav_item">
+            <a href="#" class="header__nav_item_link">Контакты</a>
+        </li>
+    </ul>
+</nav>
+<!-- Затемнение -->
+<div class="header__overlay"></div>
+
+<nav class="header__nav_phone">
+    <div class="nav__phone_menu">
+
+        <div class="menu_block_action">
+            <img src="image/icon/marker.svg" alt="" class="menu_block__icon">
+            <select name="city" class="header__city_select">
+                <option class="header__city_select_option" value="ekb">Екатеринбург</option>
+                <option class="header__city_select_option" value="tyumen">Тюмень</option>
+            </select>
+        </div>
+
+        <div class="menu_block_action">
+            <img src="image/icon/zamok.svg" alt="" class="menu_block__icon">
+            <h3 class="menu_block__subtitle">Личный кабинет</h3>
+        </div>
+
+        <div class="menu_block">
+            <ul class="menu_block__list">
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Главная</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">О компании</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Каталог</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Услуги</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Как купить</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Проекты</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Новости</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Блог</a></li>
+                <li class="menu_block__item"><a href="#" class="menu_block__link subtitle">Контакты</a></li>
+            </ul>
+        </div>
+
+        <div class="menu_block menu_block_action">
+            <img src="image/icon/karzina.svg" alt="" class="menu_block__icon">
+            <h3 class="menu_block__subtitle">Корзина</h3>
+            <div class="menu_block__count">0</div>
+        </div>
+
+        <div class="menu_block menu_block_action">
+            <img src="image/icon/favorit.svg" alt="" class="menu_block__icon">
+            <h3 class="menu_block__subtitle ">Отложенные</h3>
+            <div class="menu_block__count">0</div>
+        </div>
+
+        <div class="menu_block menu_block_action">
+            <img src="image/icon/traid.svg" alt="" class="menu_block__icon">
+            <h3 class="menu_block__subtitle">Сравнение товаров</h3>
+            <div class="menu_block__count">0</div>
+        </div>
+
+        <div class="menu_block menu_block_action">
+            <img src="image/icon/phone.svg" alt="" class="menu_block__icon">
+            <a href="tel:+73432435949" class="menu_block__subtitle">+7 (343) 243-59-49</a>
+        </div>
+    </div>
+
+    <div class="nav__phone_contact">
+        <h3 class="phone_contact__subtitle">Контактная информация</h3>
+
+        <div class="phone_contact__block">
+            <div class="phone_contact__item">
+                <img class="phone_contact__icon" src="image/icon/Email_black.svg" alt="Почта">
+                <a href="mailto:info@alfteh.ru" class="phone_contact__link text">info@alfteh.ru</a>
+            </div>
+            <div class="phone_contact__item">
+                <img src="image/icon/marker.svg" alt="Место" class="phone_contact__icon">
+                <p class="phone_contact__text text">Екатеринбург, ул. Мамина Сибиряка 36, офис 408</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="phone_contact__block">
+        <div class="phone_contact__socials">
+            <a href="https://vk.ru/feed" class="phone_contact__social">
+                <img class="phone_contact__social_img" src="image/icon/vk_nav.svg" alt="ВКонтакте">
+                <p class="phone_contact__social_text text">Вконтакте</p>
+            </a>
+            <a href="https://wa.me/+73432435949" class="phone_contact__social">
+                <img class="phone_contact__social_img" src="image/icon/Whatsapp_nav.svg" alt="WhatsApp">
+                <p class="phone_contact__social_text text">WhatsApp</p>
+            </a>
+        </div>
+    </div>
+</nav>
+</header>
+
+<div class="page__header">
+    <nav class="breadcrumbs">
+        <a href="#" class="breadcrumbs__link">Главная</a>
+        <span class="breadcrumbs__sep">–</span>
+        <span class="breadcrumbs__current">Для подрядчиков</span>
+    </nav>
+    <h2 class="page__title title">Для подрядчиков</h2>
+</div>
+
+
+<section class="section__advantages block">
+    <h1 class="advantages__title mine_title">Строительные материалы для вашего объекта <span
+            class="advantages__title-red">на выгодных условиях</span></h1>
+    <div class="advantages">
+        <div class="advantages__row-up">
+            <div class="advantages__card">
+                <div class="advantages__card_product">
+                    <img src="/image/icon/product.svg" alt="img,product" class="advantages__card_img">
+                    <p class="advantages__card_text text">10 000+ товаров</p>
+                </div>
+            </div>
+
+            <div class="advantages__card">
+                <div class="advantages__card_factory">
+                    <img src="/image/icon/factory.svg" alt="img" class="advantages__card_img">
+                    <p class="advantages__card_text text">30+ заводов</p>
+                </div>
+            </div>
+        </div>
+        <div class="advantages__row-down">
+            <div class="advantages__card">
+                <div class="advantages__card_quality">
+                    <img src="/image/icon/quality.svg" alt="img" class="advantages__card_img">
+                    <p class="advantages__card_text text">5+ лет на рынке</p>
+                </div>
+            </div>
+
+            <div class="advantages__card">
+                <div class="advantages__card_calculator">
+                    <img src="/image/icon/calculator.svg" alt="img" class="advantages__card_img">
+                    <p class="advantages__card_text text">Бесплатные расчеты</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="advantages__btn_block">
+        <a href="#" class="advantages__btn advantages__btn-price">Получить прайс</a>
+        <a href="#" class="advantages__btn advantages__btn-estimate">Рассчитать смету</a>
+    </div>
+</section>
+
+
+<section class="section__choose block">
+    <h2 class="choose__title title">Почему подрядчики выбирают АльфаТех</h2>
+    <div class="choose">
+        <div class="choose__card">
+            <div class="choose__card_number">1</div>
+            <div class="choose__card_content">
+                <h3 class="choose__card_content_subtitle subtitle">Весь объект в одном счете</h3>
+                <p class="choose__card_content_text text">Мы сводим кровлю, утеплитель, сухие смеси и крепеж в одну
+                    спецификацию. Вы получаете одну доставку, один пакет закрывающих документов и оптовую скидку за
+                    общий объем. Конкуренты просто «продают товар», а мы экономим до 30% времени вашего снабженца.
+                </p>
+            </div>
+
+        </div>
+        <div class="choose__card">
+            <div class="choose__card_number">2</div>
+            <div class="choose__card_content">
+                <h3 class="choose__card_content_subtitle subtitle">Офис в центре Екатеринбурга. Склад с выездом на
+                    объездную</h3>
+                <p class="choose__card_content_text text">Головной офис на Мамина-Сибиряка, 36 — для встреч,
+                    консультаций и решения всех вопросов. Основной склад в Берёзовском (ул. Кольцевая, 8а) с прямым
+                    выездом на объездную, минуя городские пробки. Отгрузка в день заявки — ваша бригада не
+                    простаивает.</p>
+            </div>
+
+        </div>
+        <div class="choose__card">
+            <div class="choose__card_number">3</div>
+            <div class="choose__card_content">
+                <h3 class="choose__card_content_subtitle subtitle">Собственный склад-филиал в Тюмени. Отгрузка без
+                    задержек</h3>
+                <p class="choose__card_content_text text">Для тюменских заказчиков — полноценный склад-филиал на
+                    Ялуторовском тракте (11-й км).Консультации, прием заявок и отгрузка ведутся на месте. Никаких
+                    перевозок через весь Урал — материал на объекте точно в срок и без лишних логистических наценок.
+                </p>
+            </div>
+
+        </div>
+        <div class="choose__card">
+            <div class="choose__card_number">4</div>
+            <div class="choose__card_content">
+                <h3 class="choose__card_content_subtitle subtitle">Точный бесплатный расчет и возврат
+                    неизрасходованных остатков</h3>
+                <p class="choose__card_content_text text">Мы не впариваем материал «с запасом 10%». Наши инженеры
+                    сделают точный расчет по вашей смете. А если после объекта остались целые заводские упаковки –
+                    мы примем их обратно в счет будущих покупок. Ваши деньги не замораживаются на складе, в отличие
+                    от работы с сетевыми гигантами.</p>
+            </div>
+
+        </div>
+        <div class="choose__card">
+            <div class="choose__card_number">5</div>
+            <div class="choose__card_content">
+                <h3 class="choose__card_content_subtitle subtitle">Личный менеджер в WhatsApp\ВК. Решает вопросы за
+                    5 минут</h3>
+                <p class="choose__card_content_text text">Забудьте про бесконечное ожидание на линии в общих
+                    колл-центрах, где каждый раз новый голос. За вами закрепляется персональный менеджер. Он знает
+                    ваши объекты, ваши спеццены и может согласовать срочную отгрузку или дополнительную скидку без
+                    бюрократии.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="section__warehouse block">
+    <h2 class="warehouse__title title">Собственный складской комплекс</h2>
+    <p class="warehouse__text text">Отгрузка в день заявки. Прямой выезд на объездную</p>
+    <div class="warehouse">
+        <div class="warehouse__row_up">
+            <img class="warehouse__img_main" src="image/warehouse/warehouse1.jpg"
+                alt="Ангар склада АльфаТех, warehouse">
+            <div class="warehouse__content">
+                <h3 class="warehouse__content_subtitle subtitle">Всё, чтобы ваш объект не стоял:</h3>
+                <ul class="warehouse__content_list">
+                    <li class="warehouse__content_list_text text">Подобрать материалы под ваш проект </li>
+                    <li class="warehouse__content_list_text text">Рассчитать точное количество с учетом нахлестов
+                    </li>
+                    <li class="warehouse__content_list_text text">Предложить аналоги, если нужной позиции нет в
+                        наличии</li>
+                    <li class="warehouse__content_list_text text">Сориентировать по срокам доставки и отгрузки</li>
+                </ul>
+            </div>
+        </div>
+        <div class="warehouse__row_down">
+            <picture class="warehouse__img_small">
+                <source media="(max-width: 768px)" srcset="image/warehouse/warehouse2_big.jpg">
+                <img src="image/warehouse/warehouse2.jpg" alt="Грузовик на территории склада">
+            </picture>
+            <picture class="warehouse__img_small">
+                <source media="(max-width: 768px)" srcset="image/warehouse/warehouse3_big.jpg">
+                <img src="image/warehouse/warehouse3.jpg" alt="Грузовик на территории склада">
+            </picture>
+            <picture class="warehouse__img_small">
+                <source media="(max-width: 768px)" srcset="image/warehouse/warehouse4_big.jpg">
+                <img src="image/warehouse/warehouse4.jpg" alt="Грузовик на территории склада">
+            </picture>
+        </div>
+    </div>
+</section>
+
+
+<section class="section__sentences block">
+    <div class="sentences">
+        <div class="sentences__row_up">
+            <div class="sentences__row_up_buyers">
+                <h2 class="sentences__buyers_title title"><span class="sentences__buyers_title-red">Выгодные условия</span> для постоянных покупателей</h2>
+                <p class="sentences__buyers_text text">Мы ценим долгосрочное партнёрство. Для постоянных клиентов действует гибкая система скидок: от 5% при регулярных закупках до 15% при годовом обороте от 500 000 ₽. Плюс — отсрочка платежа до 30 дней, персональный менеджер и резервирование товара на складе под ваши объекты.</p>
+            </div>
+
+            <div class="sentences__row_up_seasonal">
+                <h2 class="sentences__seasonal_title title"><span class="sentences__seasonal_title-red">Сезонные</span>
+                    предложения</h2>
+                <div class="sentences__seasonal_card">
+                    <div class="sentences__seasonal_card_row_up">
+                        <div class="sentences__seasonal_card_row_up_block">
+                            <h3 class="sentences__seasonal_card_block_subtitle subtitle">Лето</h3>
+                            <p class="sentences__seasonal_card_block_text text">Пик строительного сезона — время действовать. Скидки до 12% на кровельные материалы, утеплитель и сухие смеси при заказе от 50 000 ₽. Бесплатная доставка по Екатеринбургу и области при объёме от 100 000 ₽. Успейте закупиться до августа — цены вырастут.</p>
+                        </div>
+                        <div class="sentences__seasonal_card_row_up_block">
+                            <h3 class="sentences__seasonal_card_block_subtitle subtitle">Зима</h3>
+                            <p class="sentences__seasonal_card_block_text text">Готовьтесь к сезону заранее. Зимние цены на утеплитель, пароизоляцию и крепёж — на 10–15% ниже летних. Хранение на нашем складе бесплатно до марта. Закажите сейчас — получите материал весной без очередей и задержек.</p>
+                        </div>
+                    </div>
+                    <div class="sentences__seasonal_card_row_down">
+                        <div class="sentences__seasonal_card_row_down_block">
+                            <h3 class="sentences__seasonal_card_block_subtitle subtitle">Осень</h3>
+                            <p class="sentences__seasonal_card_block_text text">Закрывайте объекты в срок. Осенние акции на гидроизоляцию, водостоки и фасадные материалы. Специальные условия для подрядчиков, работающих по 44-ФЗ и 223-ФЗ. Поможем сформировать заявку и пройти тендер.</p>
+                        </div>
+                        <div class="sentences__seasonal_card_row_down_block">
+                            <h3 class="sentences__seasonal_card_block_subtitle subtitle">Весна</h3>
+                            <p class="sentences__seasonal_card_block_text text">Старт нового сезона — старт новых скидок. До 20% на весь ассортимент для новых клиентов при первом заказе от 30 000 ₽. Бесплатный расчёт сметы и выезд специалиста на объект. Закажите прайс — покажем, сколько вы сэкономите.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sentences__row_down">
+            <h2 class="sentences__row_down_title title"><span class="sentences__row_down_title-red">ХИТ</span>
+                продаж
+            </h2>
+            <div class="sentences__row_down_sales">
+                <div class="sales__card">
+                    <img class="sales__card_img" src="image/tovar/Bikrost.jpg" alt="Бикрост">
+                    <p class="sales__card_text text">Бикрост ХПП (15 м2 ) 25 рул/пал, 17пал/маш</p>
+                    <p class="sales__card_subtitle subtitle">2 558.21 ₽/рул</p>
+                    <a class="sales__card_btn" href="#">Добавить в корзину</a>
+                </div>
+
+                <div class="sales__card">
+                    <img class="sales__card_img" src="image/tovar/Moisture-resistant.jpg" alt="Плита влагостойкая">
+                    <p class="sales__card_text text">Плита влагостойкая с ориентированной стружкой Ultraplay/Уфа OSB 3 12х1250х2500</p>
+                    <p class="sales__card_subtitle subtitle">1 122.98 ₽/л.</p>
+                    <a class="sales__card_btn" href="#">Добавить в корзину</a>
+                </div>
+
+                <div class="sales__card">
+                    <img class="sales__card_img" src="image/tovar/Reflective insulation.jpg" alt="Отражающая изоляция">
+                    <p class="sales__card_text text">Отражающая изоляция Изосиб ППИ-ПЛ (25000х1000х5мм, 25м2)</p>
+                    <p class="sales__card_subtitle subtitle">1 320 ₽/рул</p>
+                    <a class="sales__card_btn" href="#">Добавить в корзину</a>
+                </div>
+
+                <div class="sales__card">
+                    <img class="sales__card_img" src="image/tovar/Profile.jpg" alt="Профиль угловой">
+                    <p class="sales__card_text text">Профиль угловой 19*19 3000 белый 60 шт уп</p>
+                    <p class="sales__card_subtitle subtitle">90.79 ₽/шт</p>
+                    <a class="sales__card_btn" href="#">Добавить в корзину</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section__request block">
+    <div class="request">
+        <div class="request__content">
+            <h2 class="request__content_title title">Остались вопросы? Нужна консультация?</h2>
+            <p class="request__content_text text">Оставьте свой номер телефона — наш специалист перезвонит вам в
+                течение 15 минут в рабочее время.</p>
+            <h3 class="request__content_subtitle subtitle">Мы можем:</h3>
+            <ul class="request__content_list">
+                <li class="request__content_list_text text">Подобрать материалы под ваш проект</li>
+                <li class="request__content_list_text text">Рассчитать точное количество с учетом нахлестов</li>
+                <li class="request__content_list_text text">Предложить аналоги, если нужной позиции нет в наличии
+                </li>
+                <li class="request__content_list_text text">Сориентировать по срокам доставки и отгрузки</li>
+            </ul>
+        </div>
+
+        <form class="request__form">
+            <h2 class="request__form_title title">Оставить заявку</h2>
+            <label class="request__form_label text" for="name">Ваше имя <span
+                    class="request__form_label-red">*</span></label>
+            <!-- autocomplete="name" это чтобы сожно было использовать подстановку что помнит браузер -->
+            <input id="name" type="text" pattern="[а-яА-ЯёЁ\s\-]{2,50}" class="request__form_input" placeholder="Имя"
+                required>
+            <label class="request__form_label text" for="number">Ваш номер телефона <span
+                    class="request__form_label-red">*</span></label>
+            <input id="number" type="tel" class="request__form_input"
+                pattern="(\+7|8)[\s\-\(\)]*\d{3}[\s\-\(\)]*\d{3}[\s\-\(\)]*\d{2}[\s\-\(\)]*\d{2}"
+                placeholder="Номер телефона" required>
+            <label class="request__form_label text" for="comment">Комментарий (не обязательно)</label>
+            <textarea id="comment" class="request__form_textarea" rows="4" placeholder="Комментарий"></textarea>
+            <button type="submit" class="request__form_btn">Позвоните мне</button>
+            <label class="request__form_label request__form_label_check">
+                <input type="checkbox" required checked class="request__form_checkbox">
+                <span class="request__form_checkbox-custom"></span>
+                <p class="request__form_label_text text">Я согласен на <span class="request__form_label-red">
+                        обработку персональных данных</span></p>
+            </label>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+
+    <div class="footer__up">
+        <div class="footer__block">
+            <a href="#" class="footer__block_title_link subtitle">О компании</a>
+            <div class="footer__block_links">
+                <a href="#" class="footer__block_link text">ГосОборонЗаказ по 275-ФЗ</a>
+                <a href="#" class="footer__block_link text">Партнеры</a>
+                <a href="#" class="footer__block_link text">Реквизиты</a>
+                <a href="#" class="footer__block_link text">Сертификаты</a>
+                <a href="#" class="footer__block_link text">Отзывы</a>
+                <a href="#" class="footer__block_link text">Новости</a>
+                <a href="#" class="footer__block_link text">Соглашения на обработку п.д. и cookie</a>
+            </div>
+        </div>
+
+        <div class="footer__block">
+            <a href="#" class="footer__block_title_link subtitle">Услуги</a>
+            <div class="footer__block_links">
+                <a href="#" class="footer__block_link text">Расчет сэндвич-панелей</a>
+                <a href="#" class="footer__block_link text">Разработка ассортимента магазина</a>
+                <a href="#" class="footer__block_link text">Расчет звукоизоляции</a>
+                <a href="#" class="footer__block_link text">Оптимизация сметы</a>
+                <a href="#" class="footer__block_link text">Транспортные услуги</a>
+            </div>
+        </div>
+
+        <div class="footer__block">
+            <a href="#" class="footer__block_title_link subtitle">Каталог</a>
+            <div class="footer__block_links">
+                <a href="#" class="footer__block_link text">Как купить</a>
+                <a href="#" class="footer__block_link text">Проекты</a>
+                <a href="#" class="footer__block_link text">Финалы</a>
+            </div>
+        </div>
+
+        <div class="footer__block">
+            <h3 class="footer__block_title subtitle">Оставайтесь на связи</h3>
+            <div class="footer__messeges">
+                <a href="https://vk.ru/feed" class="footer__messege footer__messege_vk">
+                    <img src="image/icon/vk.svg" alt="ВКонтакте">
+                </a>
+                <a href="https://wa.me/+73432435949?text=%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D0%B8%D0%BC%20%D0%BD%D0%B0%20%D0%B2%D1%81%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.%20%D0%A1%D0%BF%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D0%B9%D1%82%D0%B5%21"
+                    class="footer__messege footer__messege_whatsApp">
+                    <img src="image/icon/whatsApp.svg" alt="WhatsApp">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__block">
+            <h3 class="footer__block_title subtitle">Наши контакты</h3>
+            <div class="footer__block_links footer__contacts">
+                <div class="footer__contact">
+                    <img class="footer__contact_icon" src="image/icon/phone_footer.svg" alt="Телефон">
+                    <a href="tel:+73432435949" class="footer__block_link text">+7 (343) 243-59-49</a>
+                </div>
+                <div class="footer__contact">
+                    <img class="footer__contact_icon" src="image/icon/email_footer.svg" alt="Почта">
+                    <a href="mailto:info@alfteh.ru" class="footer__block_link text">info@alfteh.ru</a>
+                </div>
+                <div class="footer__contact">
+                    <img class="footer__contact_icon" src="image/icon/location_footer.svg" alt="Адрес">
+                    <p class="footer__contact_text text">Екатеринбург, ул. Мамина Сибиряка 36, офис 408</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer__down">
+        <p class="footer__copy text">2026 © Все права защищены</p>
+    </div>
+</footer>
+
+<a href="#top" class="scroll__top"><img class="top_strelka" src="image/icon/strelka_top.svg" alt="Вверх"></a>
+
+<script src="js/main.js"></script>
+</body>
+
+</html>

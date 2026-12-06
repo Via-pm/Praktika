@@ -1,0 +1,342 @@
+@media (max-width: 1200px) {
+    .advantages__title{
+        margin-top: 0;
+    }
+
+    .sentences__row_up {
+        grid-template-columns: 1fr; /* Блоки друг под другом */
+    }
+    .sentences__row_up_buyers {
+        margin-top: var(--space-s);
+        margin-bottom: var(--space-m);
+    }
+
+    .header__action {
+        gap: var(--space-m);
+    }
+    .header__action_block:first-child{
+        margin-right: -5px;
+    }
+
+    .header__search_icon{
+        top: 13.5px;
+        right:20px ;
+    }
+
+
+    .header__phone_number_img {
+        margin-right: var(--space-xs);
+    }
+
+
+    .sentences__row_down_sales {
+        margin-bottom: var(--space-xl);
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 1170px) {
+    .header__nav_blok {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 990px){
+    .footer__up{
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 1fr;
+        justify-items: center;
+    }
+    .footer__block:last-child{
+        grid-column: 2/4;
+        grid-row: 2;
+        justify-self: first baseline;
+        padding-left: var(--space-xs);
+    }
+    .footer__block:nth-last-child(2){
+        padding-left: 0;
+        grid-column: 1/2;
+        grid-row: 2;
+        justify-self: first baseline ;
+    }
+    .scroll__top{
+        display: none;
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 940px){
+    .header__search{
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+    .header__search_input{
+        display: none;
+    }
+    .header__search_icon{
+        position: static;
+    }
+    .header__phone_number,.header__phone_number_img{
+        display: none;
+    }
+    .header__phone_img {
+        display: inline-block;
+    }
+    .choose__card:last-child{
+        width: 80%;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .advantages__title {
+        max-width: 100%;
+    }
+    .advantages__row-up,
+    .advantages__row-down {
+        grid-template-columns: 1fr;
+    } 
+    .advantages__card {
+        margin-bottom: var(--space-l);
+    }
+    .advantages__btn_block {
+        flex-direction: column;
+    }
+
+    .choose {
+        grid-template-columns: 1fr;
+    }
+    .choose__card {
+        align-items: center;
+    }
+    .choose__card:last-child {
+        width: 100%; /* Убираем 70%, чтобы на телефоне не было узкой полоски */
+        margin: 0;
+    }
+    .choose__card_number {
+        min-width: 60px;
+        height: 60px;
+        font-size: var(--font-size_subtitle);
+    }
+
+
+
+    .warehouse__row_up {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: var(--space-m);
+    }
+
+    .warehouse__img_main {
+        width: 100%;
+        object-fit: cover;
+        box-shadow: 0 0px 10px var(--color-shadow);
+        border: 3px solid var(--color-label_border);
+    }
+
+    .warehouse__content {
+        padding: 0;
+    }
+
+    .warehouse__row_down {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+    }
+
+    .warehouse__img_small {
+        width: 100%;
+        object-fit: cover;
+        box-shadow: 0 0px 10px var(--color-shadow);
+        border: 3px solid var(--color-label_border);
+    }
+
+    .sentences__row_down_title{
+        margin-top: var(--space-m);
+    }
+
+
+    .sentences {
+        padding-bottom: var(--space-l);
+    }
+    .sentences__row_down_sales {
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: var(--space-xl);
+    }
+    .sales__card {
+        margin-top: 0;
+    }
+ }
+
+
+
+
+@media (max-width: 590px) {
+    /* --- ШАПКА --- */
+    .header__logo {
+        width: auto;
+    }
+    .header__city{
+        display: none;
+    }
+    .header__action_block{
+        display: none;
+    }
+    .header__action_block:last-child{
+        display: inline-block;
+    }
+
+
+ /* --- НАВИГАЦИЯ --- */
+    .header__nav {
+        display: none;
+    }
+    .header__nav_img {
+        display:inline-block;
+    }
+
+
+    .sentences__seasonal_card{
+        grid-template-rows: repeat(1, 1fr);
+    }
+    .sentences__seasonal_card_row_up, 
+    .sentences__seasonal_card_row_down {
+        grid-template-columns: 1fr;
+    }
+    .sentences__row_down_title{
+        margin-top: var(--space-xl);
+    }
+
+    .sentences__row_down_sales {
+        grid-template-columns: 1fr;
+        gap: var(--space-m);
+        padding-bottom: var(--space-m);
+    }
+    .sales__card:hover {
+        transform: none;
+    }
+    .sales__card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        align-items: center;
+        justify-items: center;
+        gap: 0 var(--space-s);
+
+    }
+    .sales__card_img {
+        grid-column: 1;
+        grid-row: 1/4;
+        margin: 0;
+    }
+    .sales__card_text,
+    .sales__card_subtitle,
+    .sales__card_btn {
+        grid-column: 2;
+        margin: 0;
+    }
+    .sales__card_text,
+    .sales__card_subtitle{
+        grid-row: 1;
+        grid-row: var(--space-xs);
+        margin: 0;
+    }
+
+    .request {
+        grid-template-columns: 1fr;
+    }
+    .choose__card_number{
+        display: none;
+    }
+    .choose__card_content_subtitle {
+        position: relative;
+        padding-left: var(--space-m);
+        margin-bottom: var(--space-xs);
+    }
+
+    /* 5. Точка-маркер */
+    .choose__card_content_subtitle::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 7px;
+        height: 7px;
+        background-color: var(--color-list);
+        border-radius: 50%;
+    }
+}
+
+
+@media (max-width: 390px){
+    .header__logo {
+        height: 32px;
+    }
+    .sales__card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap:var(--space-s) var(--space-xs);
+        align-items: center;
+        justify-items: center;
+
+    }
+    .sales__card_img {
+        height: 120px;
+        width: 120px;
+        grid-column: 1;
+        grid-row: 1/3;
+        margin: 0;
+    }
+    .sales__card_text{
+        grid-column:2;
+        grid-row: 1;
+        margin: 0;
+    }
+    .sales__card_subtitle{
+        grid-column:2 ;
+        grid-row: 2;
+        margin: 0;
+    }
+    .sales__card_btn {
+        grid-row: 3;
+        grid-column: 1/3;
+        margin: 0;
+    }
+
+    .footer__up{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .footer__block{
+        align-items: center;
+        margin-bottom: var(--space-xs);
+    }
+    .footer__block_links {
+        align-items: center;
+    }
+    .footer__block_title{
+        margin: 0;
+    }
+    .footer__contacts{
+        width: 50%;
+        align-items: flex-start;
+    }
+    .footer__block_title{
+        margin-bottom: var(--space-m);
+    }
+}
+@media (max-width: 330px){
+    .header__block{
+        gap: var(--space-xs);
+    }
+    .header__action_block_icon-count{
+        width: 20px;
+        height: 20px;
+    }
+}
