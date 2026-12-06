@@ -98,12 +98,17 @@
     .advantages__row-up,
     .advantages__row-down {
         grid-template-columns: 1fr;
+        gap: 0;
     } 
+    .advantages__btn {
+        margin-bottom: var(--space-m);
+    }
     .advantages__card {
         margin-bottom: var(--space-l);
     }
     .advantages__btn_block {
         flex-direction: column;
+        margin: var(--space-s) 0;
     }
 
     .choose {
