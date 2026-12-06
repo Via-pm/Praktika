@@ -372,8 +372,7 @@ body{
     font-weight: bold;
     transition: 0.2s;
     position: relative;
-    /* text-wrap: nowrap; не на всех браузерах поддерживаеться*/
-    white-space: nowrap;/* ЧТОООООООООООООООО ЭТООООООООООООООООООООООООООООООООООООООООООО*/
+    white-space: nowrap; /*запрещает перенос текста на новую строку*/
 }
 
 .header__nav_item:nth-child(2) .header__nav_item_link::before{

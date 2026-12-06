@@ -52,14 +52,14 @@
     .footer__block:last-child{
         grid-column: 2/4;
         grid-row: 2;
-        justify-self: first baseline;
+        justify-self: baseline;
         padding-left: var(--space-xs);
     }
     .footer__block:nth-last-child(2){
         padding-left: 0;
         grid-column: 1/2;
         grid-row: 2;
-        justify-self: first baseline ;
+        justify-self: baseline ;
     }
     .scroll__top{
         display: none;
@@ -262,7 +262,6 @@
         margin-bottom: var(--space-xs);
     }
 
-    /* 5. Точка-маркер */
     .choose__card_content_subtitle::before {
         content: "";
         position: absolute;
